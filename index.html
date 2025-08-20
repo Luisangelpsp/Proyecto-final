@@ -1,0 +1,51 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Muro Interactivo</title>
+<link rel="stylesheet" href="styles.css">
+<script src="app.js" defer></script>
+</head>
+<body>
+<div class="container">
+<h1>Muro Interactivo</h1>
+
+
+
+<div class="form" id="registerForm">
+<h2>Crear cuenta</h2>
+<input type="text" id="regUsuario" placeholder="Usuario">
+<input type="password" id="regClave" placeholder="Clave">
+<input type="text" id="regNombre" placeholder="Nombre">
+<input type="text" id="regApellido" placeholder="Apellido">
+<button onclick="register()">Registrar</button>
+</div>
+
+
+
+<div class="form" id="loginForm">
+<h2>Iniciar Sesión</h2>
+<input type="text" id="loginUsuario" placeholder="Usuario">
+<input type="password" id="loginClave" placeholder="Clave">
+<button onclick="login()">Entrar</button>
+</div>
+
+
+
+<div class="form hidden" id="postForm">
+<h2>Nuevo Post</h2>
+<textarea id="postContent" placeholder="Escribe algo..."></textarea>
+<button onclick="addPost()">Publicar</button>
+<button onclick="logout()">Cerrar Sesión</button>
+</div>
+
+
+
+<div class="posts" id="posts"></div>
+</div>
+
+
+<script src="app.js"></script>
+</body>
+</html>
